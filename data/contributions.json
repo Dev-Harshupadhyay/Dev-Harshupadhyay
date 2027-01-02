@@ -3,8 +3,8 @@
   "days": [
     {
       "date": "2027-01-01",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 4
     },
     {
       "date": "2027-01-02",
@@ -1828,16 +1828,16 @@
     }
   ],
   "stats": {
-    "total_last_year": 0,
+    "total_last_year": 1,
     "current_streak": 0,
-    "longest_streak": 0,
+    "longest_streak": 1,
     "best_day": {
       "date": "2027-01-01",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 4
     },
     "monthly_totals": {
-      "2027-01": 0,
+      "2027-01": 1,
       "2027-02": 0,
       "2027-03": 0,
       "2027-04": 0,
@@ -1850,7 +1850,7 @@
       "2027-11": 0,
       "2027-12": 0
     },
-    "active_days": 0,
-    "generated_at": "2027-01-01T14:59:11.248288Z"
+    "active_days": 1,
+    "generated_at": "2027-01-02T13:46:16.560279Z"
   }
 }
